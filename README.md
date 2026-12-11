@@ -1,89 +1,74 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E1B4B,100:312E81&height=210&section=header&text=Rajnesh%20Upadhyay&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Creative%20Technologist%20%E2%80%A2%20Founder%20%40%20Oryizon&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Rajnesh Upadhyay Banner" />
-
-<!-- Animated Typing Subtitle -->
 <a href="https://protfolio-rajnesh.vercel.app" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Production+SaaS+%26+Web+Apps+with+Next.js+%26+TypeScript;Full-Stack+Engineering+%2B+Motion+UI+%2B+AI+Automation;Crafting+Digital+Products+%40+Oryizon+%7C+Pune%2C+India" alt="Typing SVG" />
+  <img src="./assets/neofetch-hero.svg" width="100%" alt="Rajnesh Upadhyay — Terminal Profile & ASCII Code Portrait" />
 </a>
 
-<br />
+<br /><br />
 
-<!-- Social & Quick Links -->
 <p>
   <a href="https://protfolio-rajnesh.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <a href="https://oryizon-company.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Oryizon-1E1B4B?style=for-the-badge&logo=rocket&logoColor=A78BFA" alt="Oryizon" />
+    <img src="https://img.shields.io/badge/Oryizon_Agency-0D1117?style=for-the-badge&logo=rocket&logoColor=A78BFA" alt="Oryizon" />
   </a>
   <a href="https://www.instagram.com/creatoracademy264/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=F472B6" alt="Instagram" />
   </a>
   <a href="mailto:rajenshu8905@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=20781a05g8raj-droid&label=Profile%20Views&color=6366F1&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=20781a05g8raj-droid&label=VIEWS&color=1E293B&style=for-the-badge" alt="Profile Views" />
 </p>
 
 </div>
 
 ---
 
-### `whoami`
+### `01 // Engineering Philosophy`
 
-```ts
-const rajnesh = {
-  role: "Full-Stack Web Developer & AI Creative Technologist",
-  founderAt: "Oryizon (Corporate Tech & Digital Solutions)",
-  location: "Pune, India",
-  focus: ["Next.js 16", "React 19", "TypeScript", "SaaS & ERPs", "Generative AI"],
-  motionAnd3D: ["GSAP", "Framer Motion", "Lenis", "Three.js"],
-  currentlyBuilding: "Scalable web platforms, AI-powered SaaS & high-converting brand experiences",
-};
-```
-
-- **Engineering + Creative Pipeline:** From database schemas (`Prisma`, `Supabase`, `Firebase`) and APIs to interactive `GSAP` / `Three.js` frontends and AI media automation.
-- **Shipping Real Products:** Built and deployed 20+ full-stack apps including School ERPs, B2B Marketplaces, QR Restaurant SaaS, and Exam Prep platforms.
-- **Open to:** Full-stack engineering collaborations, SaaS builds, and agency partnerships.
-
----
-
-### Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nodejs,express,prisma,supabase,firebase,postgres,html,css,threejs,vite,git,github,vercel,vscode&perline=10" alt="Tech Stack Icons" />
-</div>
-
-<br />
-
-<div align="center">
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Frontend & Motion** | `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `shadcn/ui` · `GSAP` · `Framer Motion` · `Three.js` |
-| **Backend & Database** | `Node.js` · `Express` · `Prisma` · `Supabase` · `Firebase` · `PostgreSQL` · `NextAuth` · `WebSockets` |
-| **AI, Payments & Cloud** | `Google Gemini API` · `Razorpay` · `Vercel` · `GitHub Actions` |
-
-</div>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>Full-Stack Systems</h4>
+      End-to-end architecture with <strong>Next.js 16</strong>, <strong>React 19</strong>, <strong>TypeScript</strong>, <strong>Prisma</strong>, and <strong>Supabase</strong> — built for clean schemas, type safety, and fast production deploys.
+    </td>
+    <td width="33%" valign="top">
+      <h4>Motion &amp; Craft</h4>
+      High-impact interfaces engineered with <strong>GSAP</strong>, <strong>Framer Motion</strong>, <strong>Lenis</strong>, and <strong>Three.js</strong> — pairing crisp UI systems with memorable interaction design.
+    </td>
+    <td width="33%" valign="top">
+      <h4>AI &amp; Automation</h4>
+      Integrating <strong>Google Gemini API</strong>, real-time <strong>WebSockets</strong>, and AI visual/ad pipelines into practical SaaS products and brand experiences at <strong>Oryizon</strong>.
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Featured Live Projects
+### `02 // Production Systems & Live Deployments`
 
-| Project | Description | Stack | Live |
+| Project | Architecture &amp; Scope | Core Stack | Deployment |
 | :--- | :--- | :--- | :---: |
-| **[ORYIZON-COMPANY](https://github.com/20781a05g8raj-droid/ORYIZON-COMPANY)** | Corporate tech agency & digital solutions platform with smooth scroll & payment integration | `Next.js 16` · `Supabase` · `GSAP` · `Razorpay` | [Live Demo](https://oryizon-company.vercel.app) |
-| **[RESTURANT-QR-MENU](https://github.com/20781a05g8raj-droid/RESTURANT-QR-MENU)** | Smart QR-code restaurant menu, real-time ordering & AI menu assistant | `React 19` · `Express` · `Firebase` · `Gemini AI` | [Live Demo](https://resturantqr.vercel.app) |
-| **[EduFlow School ERP](https://github.com/20781a05g8raj-droid/erp-shool)** | Full-stack school management ERP with dashboards, auth, tables & analytics | `Next.js 16` · `Prisma` · `NextAuth` · `shadcn/ui` | [Live Demo](https://erp-shool-five.vercel.app) |
-| **[MockNepal](https://github.com/20781a05g8raj-droid/MockNepal)** | Competitive exam preparation & mock test platform with structured seeding | `Next.js 15` · `React 19` · `TypeScript` · `Prisma` | [Live Demo](https://mock-nepal.vercel.app) |
-| **[GS Nepal](https://github.com/20781a05g8raj-droid/gsnepal)** | B2B wholesale trading marketplace connecting suppliers and bulk buyers | `React` · `Vite` · `Supabase` · `Tailwind v4` | [Live Demo](https://gsnepal.vercel.app) |
-| **[Arcade Portfolio](https://github.com/20781a05g8raj-droid/Protfolio-Rajnesh)** | Interactive riso-comic & retro arcade edition developer portfolio | `HTML5` · `CSS3` · `JavaScript` · `Web Audio` | [Live Demo](https://protfolio-rajnesh.vercel.app) |
+| **[ORYIZON-COMPANY](https://github.com/20781a05g8raj-droid/ORYIZON-COMPANY)** | Corporate tech agency &amp; digital solutions platform with smooth scroll, auth &amp; checkout | `Next.js 16` · `Supabase` · `GSAP` · `Razorpay` | [**Live ↗**](https://oryizon-company.vercel.app) |
+| **[RESTURANT-QR-MENU](https://github.com/20781a05g8raj-droid/RESTURANT-QR-MENU)** | Smart QR-code restaurant menu, real-time ordering &amp; AI menu assistant | `React 19` · `Express` · `Firebase` · `Gemini AI` | [**Live ↗**](https://resturantqr.vercel.app) |
+| **[EduFlow School ERP](https://github.com/20781a05g8raj-droid/erp-shool)** | Multi-module school management ERP with role-based auth, data tables &amp; analytics | `Next.js 16` · `Prisma` · `NextAuth` · `shadcn/ui` | [**Live ↗**](https://erp-shool-five.vercel.app) |
+| **[MockNepal](https://github.com/20781a05g8raj-droid/MockNepal)** | Competitive exam preparation &amp; mock test platform with structured DB seeding | `Next.js 15` · `React 19` · `TypeScript` · `Prisma` | [**Live ↗**](https://mock-nepal.vercel.app) |
+| **[GS Nepal](https://github.com/20781a05g8raj-droid/gsnepal)** | B2B wholesale trading marketplace connecting suppliers &amp; bulk buyers | `React` · `Vite` · `Supabase` · `Tailwind v4` | [**Live ↗**](https://gsnepal.vercel.app) |
+| **[Arcade Portfolio](https://github.com/20781a05g8raj-droid/Protfolio-Rajnesh)** | Interactive riso-comic &amp; retro arcade edition portfolio with Web Audio synth | `HTML5` · `CSS3` · `JavaScript` · `Web Audio` | [**Live ↗**](https://protfolio-rajnesh.vercel.app) |
 
 ---
 
-### GitHub Analytics
+### `03 // Tech Stack`
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,nodejs,express,prisma,supabase,firebase,postgres,threejs,vite,html,css,git,github,vercel,vscode&perline=10" alt="Tech Stack" />
+</div>
+
+---
+
+### `04 // GitHub Telemetry`
 
 <div align="center">
 
@@ -103,5 +88,5 @@ const rajnesh = {
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:1E1B4B,100:0F172A&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <sub><code>// Rajnesh Upadhyay · Founder @ Oryizon · Pune, India · Built with TypeScript &amp; Precision</code></sub>
 </div>
